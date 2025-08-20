@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "In-Browser AI Summarizer",
+  "version": "1.0",
+  "description": "Summarizes the current webpage entirely in the browser (extractive TextRank)",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Summarize Page"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
